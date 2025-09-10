@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="/style/vars.css">
+    <link rel="stylesheet" href="/style/framework.css">
+    <link rel="stylesheet" href="/style/main.css">
+    <link rel="stylesheet" href="/style/todos-table.css">
+    <link rel="stylesheet" href="/style/dialog.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="logo">Todo List</h1>
+        <div class="right">
+            <div class="search">
+                <input type="text" placeholder="Search Tasks ..." id="searchInput">
+            </div>
+
+        </div>
+    </header>
+    
+    <section class="header-container">
+        <div class="add-todo">  
+            <input type="text" class="input-field" placeholder="Add new task ..." id="todoTitle">
+            <button class="btn danger" id="addTodo" data-action="addTodo">Add Todo</button>
+        </div>
+
+        <div class="refersh-btn">
+            <button class="btn primary" data-action="syncData" id="syncData">Sync Data</button>
+        </div>
+    </section>
+
+    <!-- Delete Confirmation Dialog -->
+    <section class="confirm-dialog-shield" id="deleteConfirm">
+        <div class="dialog">
+            <h1 class="title">
+                Delete Todo Item
+            </h1>
+
+            <div class="message">
+                Are You Sure You Want To Delete This Item
+            </div>
+
+            <div class="actions">
+                <button class="btn outlined" data-action="cancel">Cancel</button>
+                <button class="btn danger" data-action="confirmdelete">Delete</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Dialog -->
+    <section class="confirm-dialog-shield" id="dialog">
+        <div class="dialog">
+            <h1 class="title"></h1>
+
+            <div class="message"></div>
+
+            <div class="actions">
+                <button class="btn outlined" data-action="hideDialog" id="hideDialog">Ok</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="todos-table">
+        <table>
+            <thead>
+                <tr>
+                    <th>#ID</th>
+                    <th>Todo Description</th>
+                    <th>User ID</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="todoBody"></tbody>
+
+            <tfoot>
+                <td colspan="5">
+                    Total Todos: <span id="totalTodos"></span>
+                </td>
+            </tfoot>
+        </table>
+    </section>
+
+    <script src="./js/main.js" type="module"></script>
+</body>
+</html>
