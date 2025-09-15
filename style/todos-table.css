@@ -1,0 +1,54 @@
+.todos-table{
+    border-top: 1px solid #ccc;
+    padding: 2rem;
+
+    table{
+        width:100%;
+    }
+
+    table, td,th{
+        border-collapse: collapse;
+        border-top:1px solid #ccc;
+        padding: 0.4rem 0.6rem;
+        text-align: center;
+    }
+
+    thead{
+        background-color: #eee;
+    }
+
+    th{
+        text-align: center;
+        border-top:0px;
+    }
+
+    .status{
+        padding:0.3rem 0.5rem;
+        border-radius: 8px;
+    }
+
+    .status.pending{
+        background-color: yellow;
+    }
+
+    .status.completed{
+        background-color: rgb(86, 186, 86);
+        color: white;
+    }
+
+    .btns{
+        display: flex;
+        justify-content: center;
+        gap:0.4rem;
+    }
+
+    .btns button:disabled{
+        cursor:not-allowed;
+        background-color: #ccc;
+    }
+
+    tfoot{
+        font-weight: bold;
+        font-size: 24px;
+    }
+}

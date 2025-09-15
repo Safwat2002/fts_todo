@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 2rem;
+    align-items: center;
+    background-color: var(--theme-bg);
+
+
+    .logo {
+        color: var(--theme-font);
+    }
+
+
+    .right {
+        .search {
+            input {
+                outline: none;
+                padding: 0.5rem 1rem;
+                border: 1px solid var(--theme-bg);
+
+                &:hover{
+                    border:1px solid #eee
+                }
+            }
+
+        }
+    }
+}
+
+.header-container{
+    display: flex;
+    justify-content: space-between;
+    padding:2rem;
+}
+
